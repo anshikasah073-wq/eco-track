@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EcoTrack - Carbon Footprint Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌱 EcoTrack</h1>
+<p>Track your daily carbon footprint</p>
+
+<div class="container">
+
+<h2>Transportation</h2>
+<label>Daily Car Travel (km)</label>
+<input type="number" id="car">
+
+<h2>Food</h2>
+<label>Meat Meals per Week</label>
+<input type="number" id="meat">
+
+<h2>Energy</h2>
+<label>Electricity Usage (kWh/day)</label>
+<input type="number" id="energy">
+
+<br><br>
+
+<button onclick="calculateFootprint()">Calculate Carbon Footprint</button>
+
+<h2 id="result"></h2>
+
+<h3>Eco Suggestions</h3>
+<p id="suggestion"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
